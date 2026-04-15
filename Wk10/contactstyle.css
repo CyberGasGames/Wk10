@@ -1,0 +1,68 @@
+body{
+    font-style: sans-serif;
+    margin: 20px;
+    background-color: rgb(109, 218, 136);
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #000;
+    max-width: 500px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+header{
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: #000;
+    margin-bottom: 20px;
+}
+header img{
+    max-width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+h2{
+    margin-top: 0;
+    font-weight: bold;
+    color: aqua;
+}
+.form-group{
+    display: grid;
+    gap: 10px;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #475431;
+}
+input[type="text"],input[type="email"],input[type="tel"],textarea{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+textarea{
+    min-height: 80px;
+}
+.contact-options{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+button[type="submit"]:hover{
+    color: rgb(8, 231, 231);
+    border: 1px solid #000;
+}
+footer{
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #000;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
